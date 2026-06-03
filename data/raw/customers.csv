@@ -1,0 +1,6 @@
+customer_id,full_name,country,signup_date
+C001,Klient Alpha,Poland,2025-01-12
+C002,Klient Beta,Germany,2025-02-03
+C003,Klient Gamma,Spain,2025-03-18
+C004,Klient Delta,France,2025-04-22
+C005,Klient Epsilon,Italy,2025-05-09

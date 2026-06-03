@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retail-pipeline-healthcheck"
+version = "0.1.0"
+description = "Prosty pipeline danych w Pythonie i SQL z walidacją, kwarantanną, monitoringiem i raportami."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+retail-pipeline = "pipeline.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

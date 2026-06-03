@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360" role="img" aria-labelledby="title desc">
+  <title id="title">Architektura pipeline'u danych</title>
+  <desc id="desc">Schemat pokazuje przepływ od plików CSV przez ingest, warstwę raw, kontrole jakości, kwarantannę, transformacje SQL i raporty.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#334155" />
+    </marker>
+    <style>
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 1.5; rx: 10; }
+      .accent { fill: #e0f2fe; stroke: #0369a1; }
+      .warn { fill: #fff7ed; stroke: #c2410c; }
+      .ok { fill: #ecfdf5; stroke: #047857; }
+      .title { font: 700 17px Arial, sans-serif; fill: #0f172a; }
+      .text { font: 14px Arial, sans-serif; fill: #334155; }
+      .small { font: 12px Arial, sans-serif; fill: #475569; }
+      .line { stroke: #334155; stroke-width: 1.7; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="978" height="358" fill="#ffffff" stroke="#e2e8f0" />
+  <text x="40" y="38" class="title">Retail Pipeline Healthcheck</text>
+  <text x="40" y="61" class="text">Lokalna symulacja pipeline'u: ingest, jakość danych, kwarantanna, SQL mart i raport operacyjny.</text>
+
+  <rect x="40" y="105" width="125" height="76" class="box accent" />
+  <text x="62" y="137" class="title">CSV</text>
+  <text x="62" y="160" class="small">data/raw</text>
+
+  <rect x="215" y="105" width="135" height="76" class="box" />
+  <text x="244" y="137" class="title">Ingest</text>
+  <text x="238" y="160" class="small">Python</text>
+
+  <rect x="400" y="105" width="145" height="76" class="box" />
+  <text x="430" y="137" class="title">Raw</text>
+  <text x="421" y="160" class="small">SQLite tables</text>
+
+  <rect x="595" y="76" width="155" height="76" class="box warn" />
+  <text x="622" y="108" class="title">Jakość</text>
+  <text x="619" y="131" class="small">quality_results</text>
+
+  <rect x="595" y="190" width="155" height="76" class="box warn" />
+  <text x="616" y="222" class="title">Kwarantanna</text>
+  <text x="612" y="245" class="small">bad records</text>
+
+  <rect x="800" y="105" width="140" height="76" class="box ok" />
+  <text x="829" y="137" class="title">SQL mart</text>
+  <text x="822" y="160" class="small">daily sales</text>
+
+  <rect x="800" y="240" width="140" height="76" class="box accent" />
+  <text x="829" y="272" class="title">Raporty</text>
+  <text x="827" y="295" class="small">MD + CSV</text>
+
+  <path d="M165 143 L215 143" class="line" />
+  <path d="M350 143 L400 143" class="line" />
+  <path d="M545 137 L595 114" class="line" />
+  <path d="M545 153 L595 222" class="line" />
+  <path d="M750 228 C785 228 780 170 800 154" class="line" />
+  <path d="M750 114 L800 137" class="line" />
+  <path d="M870 181 L870 240" class="line" />
+</svg>

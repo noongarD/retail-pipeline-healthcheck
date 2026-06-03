@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="320" viewBox="0 0 980 320" role="img" aria-labelledby="title desc">
+  <title id="title">Wyniki przykładowego uruchomienia</title>
+  <desc id="desc">Wizualizacja pokazuje 21 wierszy źródłowych, 6 poprawnych zamówień, 5 rekordów w kwarantannie i 3 nieudane kontrole jakości.</desc>
+  <style>
+    .label { font: 600 15px Arial, sans-serif; fill: #0f172a; }
+    .small { font: 13px Arial, sans-serif; fill: #475569; }
+    .value { font: 700 24px Arial, sans-serif; fill: #0f172a; }
+    .axis { stroke: #cbd5e1; stroke-width: 1; }
+  </style>
+  <rect x="1" y="1" width="978" height="318" fill="#ffffff" stroke="#e2e8f0" />
+  <text x="40" y="42" class="value">Wynik przykładowego pipeline'u</text>
+  <text x="40" y="68" class="small">Dane są syntetyczne i zawierają celowe błędy, żeby pokazać monitoring oraz kwarantannę rekordów.</text>
+
+  <line x1="250" y1="245" x2="900" y2="245" class="axis" />
+
+  <text x="40" y="122" class="label">Wiersze źródłowe</text>
+  <rect x="250" y="96" width="525" height="38" rx="7" fill="#dbeafe" />
+  <text x="790" y="123" class="value">21</text>
+
+  <text x="40" y="172" class="label">Poprawne zamówienia</text>
+  <rect x="250" y="146" width="150" height="38" rx="7" fill="#bbf7d0" />
+  <text x="415" y="173" class="value">6</text>
+
+  <text x="40" y="222" class="label">Rekordy w kwarantannie</text>
+  <rect x="250" y="196" width="125" height="38" rx="7" fill="#fed7aa" />
+  <text x="390" y="223" class="value">5</text>
+
+  <text x="40" y="272" class="label">Nieudane kontrole jakości</text>
+  <rect x="250" y="246" width="75" height="38" rx="7" fill="#fecaca" />
+  <text x="340" y="273" class="value">3</text>
+</svg>
